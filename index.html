@@ -28,7 +28,7 @@
 (function () {
     var done = false;
     function fallback() { if (!done) { done = true; location.replace('./1-index.html'); } }
-    fetch('./1-index.html', { cache: 'force-cache' }).then(function (r) { return r.text(); }).then(function (t) {
+    fetch('./1-index.html', { cache: 'no-cache' }).then(function (r) { return r.text(); }).then(function (t) {
         if (done) return;
         done = true;
         document.open();
