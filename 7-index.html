@@ -87,7 +87,7 @@ Error generating stack: `+l.message+`
       var t=i/len, w=Math.random()*2-1;
       lp=lp*0.86+w*0.14;
       var env=Math.pow(1-t,3.2)*(1-Math.exp(-t*45));
-      d[i]=(w*0.25+lp*1.1)*env*0.55;
+      d[i]=(w*0.25+lp*1.1)*env*1.5;
     }
     var src=ctx.createBufferSource(); src.buffer=buf;
     var hp=ctx.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=140;
