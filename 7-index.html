@@ -124,7 +124,7 @@ Error generating stack: `+l.message+`
     var src=ctx.createBufferSource(); src.buffer=buf;
     var hp=ctx.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=140;
     var bp=ctx.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=760; bp.Q.value=0.6;
-    var g=ctx.createGain(); g.gain.value=0.5;
+    var g=ctx.createGain(); g.gain.value=0.15;
     src.connect(hp); hp.connect(bp); bp.connect(g); g.connect(ctx.destination);
     try{ src.start(0); }catch(e){ return false; }
     plays++; window.__ihnaPuffPlays=plays;
